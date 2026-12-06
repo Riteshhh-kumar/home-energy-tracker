@@ -4,9 +4,11 @@ import com.project.device_service.dto.DeviceDto;
 import com.project.device_service.entity.Device;
 import com.project.device_service.exception.DeviceNotFoundException;
 import com.project.device_service.repository.DeviceRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+@Service
 public class DeviceService {
 
     private final DeviceRepository deviceRepository;
