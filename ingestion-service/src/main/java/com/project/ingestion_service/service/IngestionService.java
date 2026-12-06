@@ -16,6 +16,13 @@ public class IngestionService {
     }
 
     public void ingestEnergyUsage(EnergyUsageDto usageDto) {
+        EnergyUsageEvent event = EnergyUsageEvent.builder()
+                .deviceId(usageDto.deviceId())
+                .energyConsumed(usageDto.energyConsumed())
+                .timestamp(usageDto.timestamp())
+                .build();
+        kafkaTemplate.send("energy-usage",event);
+        log.info("Ingested Energy Usage Event: {}", event);
 
     }
 }

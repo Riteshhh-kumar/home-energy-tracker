@@ -2,7 +2,6 @@ package com.project.device_service.controller;
 
 import com.project.device_service.dto.DeviceDto;
 import com.project.device_service.service.DeviceService;
-import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
